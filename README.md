@@ -1,4 +1,6 @@
-*****This is my first time time using a git hub repository out of curiosity for microbiome research and I executed this over the holiday season :) ✩⋆꙳•̩̩͙❅˚🎄*̩̩͙‧͙ ‧͙*̩̩͙❆
+*****This is my first time time using a git hub repository out of curiosity for microbiome research and I executed this over the holiday season utilising support from Gemini nano:) ✩⋆꙳•̩̩͙❅˚🎄*̩̩͙‧͙ ‧͙*̩̩͙❆
+
+Python debugging, and workflow guidance were supported by Gemini (Google). Genome selection, antiSMASH execution, data parsing, and biological interpretation were carried out by the author ***
 
 \# Functional Diversity of the Human Gut Microbiome (CRC vs. Control)
 
